@@ -5,7 +5,7 @@ Bienvenido a la documentación oficial de Pronetix, una plataforma de redes prof
 ## Índice de Contenidos
 
 ### 1. Introducción
-- [1.1 Propósito](./Proposito)
+- [1.1 Propósito](./1.1 Proposito)
 - [1.2 Convenciones](./Convenciones)
 - [1.3 Audiencia](./Audiencia)
 - [1.4 Alcance](./Alcance)
