@@ -31,7 +31,9 @@ Para Pronetix, la elección del protocolo de comunicación HTTP (Hypertext Trans
 
 ### Requisitos de comunicación utilizando el modelo HTTP
 1. Protocolo de Comunicación
+
 • HTTP/HTTPS: La plataforma debe implementar HTTPS para garantizar la seguridad de los datos transmitidos. HTTPS es la versión segura de HTTP que utiliza SSL/TLS para cifrar las comunicaciones entre el navegador y el servidor. Esto es esencial para proteger la información personal de los usuarios, como perfiles, mensajes privados y credenciales de inicio de sesión.
+
 • Cifrado: Certificados SSL deben ser utilizados para garantizar la encriptación de los datos. Se debe asegurar que todas las comunicaciones se realicen
 
 Demo de previsualización de inicio de la app:
