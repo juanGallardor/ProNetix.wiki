@@ -37,4 +37,3 @@ Para Pronetix, la elección del protocolo de comunicación HTTP (Hypertext Trans
 • Cifrado: Certificados SSL deben ser utilizados para garantizar la encriptación de los datos. Se debe asegurar que todas las comunicaciones se realicen
 
 Demo de previsualización de inicio de la app:
-![Imagen de WhatsApp 2024-11-25 a las 20 47 57_c37a6ee1](https://github.com/user-attachments/assets/f6401706-1bfa-4f67-9619-e8337e08a710)
